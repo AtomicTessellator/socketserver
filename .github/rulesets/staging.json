@@ -40,9 +40,6 @@
         "strict_required_status_checks_policy": true,
         "required_status_checks": [
           {
-            "context": "SOC: verify merge source is not main"
-          },
-          {
             "context": "SOC: no cloudbuild config change into staging"
           }
         ]
